@@ -45,25 +45,25 @@
 
 ---
 
-## Download (v0.7.0)
+## Download (v0.7.1)
 
 > **Zero-dependency desktop installers**: Windows, macOS, and Linux packages bundle a standalone **Python 3.12 runtime + backend dependencies** and reuse the embedded **Node.js runtime** — download and launch immediately with no environment setup.
 
 | Platform | Recommended | Other Formats / Architectures |
 | --- | --- | --- |
-| **Windows** | [x64 Setup `.exe`](https://github.com/Tw6249/phynoma-releases/releases/download/v0.7.0/Phynoma-0.7.0-win-x64-setup.exe) | [ARM64 Setup](https://github.com/Tw6249/phynoma-releases/releases/download/v0.7.0/Phynoma-0.7.0-win-arm64-setup.exe) · [x64 Portable](https://github.com/Tw6249/phynoma-releases/releases/download/v0.7.0/Phynoma-0.7.0-win-x64-portable.exe) |
-| **macOS** | [Apple Silicon `.dmg`](https://github.com/Tw6249/phynoma-releases/releases/download/v0.7.0/Phynoma-0.7.0-mac-arm64.dmg) | [Intel `.dmg`](https://github.com/Tw6249/phynoma-releases/releases/download/v0.7.0/Phynoma-0.7.0-mac-x64.dmg) · [arm64 `.zip`](https://github.com/Tw6249/phynoma-releases/releases/download/v0.7.0/Phynoma-0.7.0-mac-arm64.zip) · [x64 `.zip`](https://github.com/Tw6249/phynoma-releases/releases/download/v0.7.0/Phynoma-0.7.0-mac-x64.zip) |
-| **Linux** | [x86_64 `.AppImage`](https://github.com/Tw6249/phynoma-releases/releases/download/v0.7.0/Phynoma-0.7.0-linux-x86_64.AppImage) · [amd64 `.deb`](https://github.com/Tw6249/phynoma-releases/releases/download/v0.7.0/Phynoma-0.7.0-linux-amd64.deb) | [arm64 `.AppImage`](https://github.com/Tw6249/phynoma-releases/releases/download/v0.7.0/Phynoma-0.7.0-linux-arm64.AppImage) · [arm64 `.deb`](https://github.com/Tw6249/phynoma-releases/releases/download/v0.7.0/Phynoma-0.7.0-linux-arm64.deb) · [x64 `.tar.gz`](https://github.com/Tw6249/phynoma-releases/releases/download/v0.7.0/Phynoma-0.7.0-linux-x64.tar.gz) · [arm64 `.tar.gz`](https://github.com/Tw6249/phynoma-releases/releases/download/v0.7.0/Phynoma-0.7.0-linux-arm64.tar.gz) |
-| **Android / iOS** | [`Phynoma-android.apk`](https://github.com/Tw6249/phynoma-releases/releases/download/v0.7.0/Phynoma-android.apk) | LAN + embedded userspace Tailscale (`tsnet`, coexists with OS VPN) QR pairing & live OTA sync; iOS via PWA or Xcode build |
-| **VS Code** | [`phynoma-0.7.0.vsix`](https://github.com/Tw6249/phynoma-releases/releases/download/v0.7.0/phynoma-0.7.0.vsix) | Checksums: [`SHA256SUMS.txt`](https://github.com/Tw6249/phynoma-releases/releases/download/v0.7.0/SHA256SUMS.txt) |
+| **Windows** | [x64 Setup `.exe`](https://github.com/Tw6249/phynoma-releases/releases/download/v0.7.1/Phynoma-0.7.1-win-x64-setup.exe) | [ARM64 Setup](https://github.com/Tw6249/phynoma-releases/releases/download/v0.7.1/Phynoma-0.7.1-win-arm64-setup.exe) · [x64 Portable](https://github.com/Tw6249/phynoma-releases/releases/download/v0.7.1/Phynoma-0.7.1-win-x64-portable.exe) |
+| **macOS** | [Apple Silicon `.dmg`](https://github.com/Tw6249/phynoma-releases/releases/download/v0.7.1/Phynoma-0.7.1-mac-arm64.dmg) | [Intel `.dmg`](https://github.com/Tw6249/phynoma-releases/releases/download/v0.7.1/Phynoma-0.7.1-mac-x64.dmg) · [arm64 `.zip`](https://github.com/Tw6249/phynoma-releases/releases/download/v0.7.1/Phynoma-0.7.1-mac-arm64.zip) · [x64 `.zip`](https://github.com/Tw6249/phynoma-releases/releases/download/v0.7.1/Phynoma-0.7.1-mac-x64.zip) |
+| **Linux** | [x86_64 `.AppImage`](https://github.com/Tw6249/phynoma-releases/releases/download/v0.7.1/Phynoma-0.7.1-linux-x86_64.AppImage) · [amd64 `.deb`](https://github.com/Tw6249/phynoma-releases/releases/download/v0.7.1/Phynoma-0.7.1-linux-amd64.deb) | [arm64 `.AppImage`](https://github.com/Tw6249/phynoma-releases/releases/download/v0.7.1/Phynoma-0.7.1-linux-arm64.AppImage) · [arm64 `.deb`](https://github.com/Tw6249/phynoma-releases/releases/download/v0.7.1/Phynoma-0.7.1-linux-arm64.deb) · [x64 `.tar.gz`](https://github.com/Tw6249/phynoma-releases/releases/download/v0.7.1/Phynoma-0.7.1-linux-x64.tar.gz) · [arm64 `.tar.gz`](https://github.com/Tw6249/phynoma-releases/releases/download/v0.7.1/Phynoma-0.7.1-linux-arm64.tar.gz) |
+| **Android / iOS** | [`Phynoma-android.apk`](https://github.com/Tw6249/phynoma-releases/releases/download/v0.7.1/Phynoma-android.apk) | LAN + embedded userspace Tailscale (`tsnet`, coexists with OS VPN) QR pairing & live OTA sync; iOS via PWA or Xcode build |
+| **VS Code** | [`phynoma-0.7.1.vsix`](https://github.com/Tw6249/phynoma-releases/releases/download/v0.7.1/phynoma-0.7.1.vsix) | Checksums: [`SHA256SUMS.txt`](https://github.com/Tw6249/phynoma-releases/releases/download/v0.7.1/SHA256SUMS.txt) |
 
 <details>
 <summary><strong>Platform installation &amp; first-launch notes</strong></summary>
 
 - **Windows**: The setup installer supports in-app upgrades via **Settings → General → Check for Updates** with SHA-256 verification.
 - **macOS**: After dragging into `Applications`, if Gatekeeper warns about an unsigned app, run `xattr -cr /Applications/Phynoma.app` once.
-- **Linux**: AppImage: `chmod +x Phynoma-0.7.0-linux-*.AppImage && ./Phynoma-0.7.0-linux-*.AppImage`; Debian/Ubuntu: `sudo apt install ./Phynoma-0.7.0-linux-*.deb`; pass `--native-frame` for tiling WMs (Hyprland / i3 / Sway).
-- **VS Code**: `code --install-extension phynoma-0.7.0.vsix --force` *(requires local Python 3.10+)*.
+- **Linux**: AppImage: `chmod +x Phynoma-0.7.1-linux-*.AppImage && ./Phynoma-0.7.1-linux-*.AppImage`; Debian/Ubuntu: `sudo apt install ./Phynoma-0.7.1-linux-*.deb`; pass `--native-frame` for tiling WMs (Hyprland / i3 / Sway).
+- **VS Code**: `code --install-extension phynoma-0.7.1.vsix --force` *(requires local Python 3.10+)*.
 - **Headless Dev Servers**: Run `phynoma-server` / `python -m studio.daemon` on Linux/macOS boxes and connect from Desktop (SSH tunnel) or Mobile.
 
 </details>
