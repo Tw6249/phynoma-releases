@@ -31,7 +31,7 @@
     <a href="#supported-engines-matrix">Engines Matrix</a> ·
     <a href="#quick-start">Quick Start</a> ·
     <a href="https://github.com/Tw6249/phynoma-releases/releases">Releases</a> ·
-    <a href="./docs/development.md">Development</a>
+    <a href="https://github.com/Tw6249/phynoma-releases/issues">Issues</a>
   </p>
 </div>
 
@@ -45,20 +45,20 @@
 
 ---
 
-## Download (v0.7.2)
+## Download (v0.7.3)
 
 > **Zero-dependency Windows installer**: Bundles a standalone **Python 3.12 runtime + backend & ScholarDeck dependencies** and reuses the embedded **Node.js runtime** — download and launch immediately with no environment setup. *(Automated releases currently focus on **Windows + Android**; macOS, Linux, iOS, and VS Code remain buildable from source via [`docs/development.md`](./docs/development.md).)*
 
 | Platform | Recommended | Other Formats / Notes |
 | --- | --- | --- |
-| **Windows** | [x64 Setup `.exe`](https://github.com/Tw6249/phynoma-releases/releases/download/v0.7.2/Phynoma-0.7.2-win-x64-setup.exe) | [ARM64 Setup](https://github.com/Tw6249/phynoma-releases/releases/download/v0.7.2/Phynoma-0.7.2-win-arm64-setup.exe) · [x64 Portable](https://github.com/Tw6249/phynoma-releases/releases/download/v0.7.2/Phynoma-0.7.2-win-x64-portable.exe) |
-| **Android** | [`Phynoma-android.apk`](https://github.com/Tw6249/phynoma-releases/releases/download/v0.7.2/Phynoma-android.apk) | LAN + embedded userspace Tailscale (`tsnet`, coexists with OS VPN) QR pairing, in-place upgrades & OTA sync; checksums: [`SHA256SUMS.txt`](https://github.com/Tw6249/phynoma-releases/releases/download/v0.7.2/SHA256SUMS.txt) |
-| **ScholarDeck Standalone** | [`scholar_deck-0.2.0-py3-none-any.whl`](https://github.com/Tw6249/phynoma-releases/releases/download/v0.7.2/scholar_deck-0.2.0-py3-none-any.whl) | Install standalone without Phynoma into 10 AI agents (Claude Code, Codex, Antigravity, Cursor, Gemini CLI, OpenCode, etc.) |
+| **Windows** | [x64 Setup `.exe`](https://github.com/Tw6249/phynoma-releases/releases/download/v0.7.3/Phynoma-0.7.3-win-x64-setup.exe) | [ARM64 Setup](https://github.com/Tw6249/phynoma-releases/releases/download/v0.7.3/Phynoma-0.7.3-win-arm64-setup.exe) · [x64 Portable](https://github.com/Tw6249/phynoma-releases/releases/download/v0.7.3/Phynoma-0.7.3-win-x64-portable.exe) |
+| **Android** | [`Phynoma-android.apk` (v0.7.2 native shell)](https://github.com/Tw6249/phynoma-releases/releases/download/v0.7.2/Phynoma-android.apk) | Unchanged native shell + embedded Tailscale (`tsnet`); auto-syncs v0.7.3 Web UI over LAN/Tailscale; checksums: [`SHA256SUMS.txt`](https://github.com/Tw6249/phynoma-releases/releases/download/v0.7.3/SHA256SUMS.txt) |
+| **ScholarDeck Standalone** | [`scholar_deck-0.2.0-py3-none-any.whl`](https://github.com/Tw6249/phynoma-releases/releases/download/v0.7.3/scholar_deck-0.2.0-py3-none-any.whl) | Install standalone without Phynoma into 10 AI agents (Claude Code, Codex, Antigravity, Cursor, Gemini CLI, OpenCode, etc.) |
 
 <details>
 <summary><strong>Installation &amp; first-launch notes</strong></summary>
 
-- **Windows**: The setup installer supports in-app upgrades via **Settings → General → Check for Updates** with SHA-256 verification.
+- **Windows**: `v0.7.3+` supports ~11 MB in-place hot-bundle OTA reloads and wizard-free silent full upgrades via **Settings → General → Check for Updates** (SHA-256 verified with automatic rollback).
 - **Android**: Install `Phynoma-android.apk` directly (`v0.7.1+` upgrades in place) and pair via QR code in Desktop **Settings → Remote Access**.
 - **ScholarDeck Standalone (Any AI Agent)**: Bundled out-of-the-box in Phynoma Desktop with one-click sync to other local agents (`MCP + CLI` or zero-restart `CLI Only`) from the Deck panel. To install standalone without Phynoma, download `scholar_deck-0.2.0-py3-none-any.whl` and run `pip install scholar_deck-0.2.0-py3-none-any.whl && scholar-deck install --target auto` (see [`plugins/scholar-deck/README.md`](./plugins/scholar-deck/README.md)).
 - **Other Platforms (macOS / Linux / iOS / VS Code)**: Source code remains fully supported; see [`docs/development.md`](./docs/development.md) to build locally or browse previous archives on [Releases](https://github.com/Tw6249/phynoma-releases/releases).

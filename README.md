@@ -31,7 +31,7 @@
     <a href="#外部引擎能力矩阵">引擎矩阵</a> ·
     <a href="#快速开始">快速开始</a> ·
     <a href="https://github.com/Tw6249/phynoma-releases/releases">Releases</a> ·
-    <a href="./docs/development.md">开发指南</a>
+    <a href="https://github.com/Tw6249/phynoma-releases/issues">Issues</a>
   </p>
 </div>
 
@@ -45,20 +45,20 @@
 
 ---
 
-## 立即下载（v0.7.2）
+## 立即下载（v0.7.3）
 
 > **Windows 桌面端零依赖开箱即用**：安装包已内置 **Python 3.12 运行时 + 后端与 ScholarDeck 全量依赖** 以及 **Node.js 运行时**，下载双击即用，无需预先配置开发环境。（当前预构建发布聚焦 **Windows + Android**，macOS / Linux / VS Code 插件仍可通过源码构建，见 [`docs/development.md`](./docs/development.md)。）
 
 | 平台 | 推荐下载 | 其他格式 / 说明 |
 | --- | --- | --- |
-| **Windows** | [x64 安装版 `.exe`](https://github.com/Tw6249/phynoma-releases/releases/download/v0.7.2/Phynoma-0.7.2-win-x64-setup.exe) | [ARM64 安装版](https://github.com/Tw6249/phynoma-releases/releases/download/v0.7.2/Phynoma-0.7.2-win-arm64-setup.exe) · [x64 便携版](https://github.com/Tw6249/phynoma-releases/releases/download/v0.7.2/Phynoma-0.7.2-win-x64-portable.exe) |
-| **Android** | [`Phynoma-android.apk`](https://github.com/Tw6249/phynoma-releases/releases/download/v0.7.2/Phynoma-android.apk) | 局域网 / 内置免 VPN Tailscale（`tsnet`）扫码即连，支持原地覆盖升级与 OTA 热更新；校验和：[`SHA256SUMS.txt`](https://github.com/Tw6249/phynoma-releases/releases/download/v0.7.2/SHA256SUMS.txt) |
-| **ScholarDeck 独立包** | [`scholar_deck-0.2.0-py3-none-any.whl`](https://github.com/Tw6249/phynoma-releases/releases/download/v0.7.2/scholar_deck-0.2.0-py3-none-any.whl) | 无需 Phynoma，直接 `pip install` 并一键装进 Claude Code / Codex / Antigravity / Cursor 等 10 个 Agent |
+| **Windows** | [x64 安装版 `.exe`](https://github.com/Tw6249/phynoma-releases/releases/download/v0.7.3/Phynoma-0.7.3-win-x64-setup.exe) | [ARM64 安装版](https://github.com/Tw6249/phynoma-releases/releases/download/v0.7.3/Phynoma-0.7.3-win-arm64-setup.exe) · [x64 便携版](https://github.com/Tw6249/phynoma-releases/releases/download/v0.7.3/Phynoma-0.7.3-win-x64-portable.exe) |
+| **Android** | [`Phynoma-android.apk` (v0.7.2 原生壳)](https://github.com/Tw6249/phynoma-releases/releases/download/v0.7.2/Phynoma-android.apk) | v0.7.3 原生层无变动，连上 v0.7.3 桌面端自动热更同步最新界面（LAN / 内置 Tailscale 扫码即连）；校验和：[`SHA256SUMS.txt`](https://github.com/Tw6249/phynoma-releases/releases/download/v0.7.3/SHA256SUMS.txt) |
+| **ScholarDeck 独立包** | [`scholar_deck-0.2.0-py3-none-any.whl`](https://github.com/Tw6249/phynoma-releases/releases/download/v0.7.3/scholar_deck-0.2.0-py3-none-any.whl) | 无需 Phynoma，直接 `pip install` 并一键装进 Claude Code / Codex / Antigravity / Cursor 等 10 个 Agent |
 
 <details>
 <summary><strong>安装与首次启动说明</strong></summary>
 
-- **Windows**：安装版支持在应用内「设置 → 外观与通用 → 检查更新」一键下载、校验 SHA-256 并重启升级。
+- **Windows**：安装 `v0.7.3+` 后，在应用内「设置 → 外观与通用 → 检查更新」支持 ~11 MB 原地极速热更新与无弹窗静默整包升级（全程 SHA-256 校验与异常自动回滚）。
 - **Android**：下载 `Phynoma-android.apk` 直接安装（`v0.7.1+` 可原地覆盖升级），在桌面端「设置 → 远程访问」扫码即连。
 - **ScholarDeck 独立插件（任意 Agent 通用）**：Windows 桌面端已内置全部 ScholarDeck 依赖并在「学术汇报」面板支持一键同步安装到本机 Claude Code / Codex / Antigravity / Cursor / Gemini CLI / OpenCode 等 Agent（支持 `MCP + CLI` 与免重启的 `仅 Skill + CLI` 双模式）；如需脱离 Phynoma 单独安装，下载 `scholar_deck-0.2.0-py3-none-any.whl` 后执行 `pip install scholar_deck-0.2.0-py3-none-any.whl && scholar-deck install --target auto`（详见 [`plugins/scholar-deck/README.md`](./plugins/scholar-deck/README.md)）。
 - **其他平台（macOS / Linux / iOS / VS Code）**：源码依然完整支持，请参考 [`docs/development.md`](./docs/development.md) 本地构建，或在 [Releases](https://github.com/Tw6249/phynoma-releases/releases) 获取历史归档包。
