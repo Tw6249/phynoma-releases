@@ -31,7 +31,7 @@
     <a href="#外部引擎能力矩阵">引擎矩阵</a> ·
     <a href="#快速开始">快速开始</a> ·
     <a href="https://github.com/Tw6249/phynoma-releases/releases">Releases</a> ·
-    <a href="https://github.com/Tw6249/phynoma-releases/issues">Issues</a>
+    <a href="./docs/development.md">开发指南</a>
   </p>
 </div>
 
@@ -45,25 +45,23 @@
 
 ---
 
-## 立即下载（v0.7.1）
+## 立即下载（v0.7.2）
 
-> **桌面端零依赖开箱即用**：Windows / macOS / Linux 安装包均已内置 **Python 3.12 运行时 + 后端依赖** 与 **Node.js 运行时**，下载双击即用，无需预先配置开发环境。
+> **Windows 桌面端零依赖开箱即用**：安装包已内置 **Python 3.12 运行时 + 后端与 ScholarDeck 全量依赖** 以及 **Node.js 运行时**，下载双击即用，无需预先配置开发环境。（当前预构建发布聚焦 **Windows + Android**，macOS / Linux / VS Code 插件仍可通过源码构建，见 [`docs/development.md`](./docs/development.md)。）
 
-| 平台 | 推荐下载 | 其他格式 / 架构 |
+| 平台 | 推荐下载 | 其他格式 / 说明 |
 | --- | --- | --- |
-| **Windows** | [x64 安装版 `.exe`](https://github.com/Tw6249/phynoma-releases/releases/download/v0.7.1/Phynoma-0.7.1-win-x64-setup.exe) | [ARM64 安装版](https://github.com/Tw6249/phynoma-releases/releases/download/v0.7.1/Phynoma-0.7.1-win-arm64-setup.exe) · [x64 便携版](https://github.com/Tw6249/phynoma-releases/releases/download/v0.7.1/Phynoma-0.7.1-win-x64-portable.exe) |
-| **macOS** | [Apple Silicon `.dmg`](https://github.com/Tw6249/phynoma-releases/releases/download/v0.7.1/Phynoma-0.7.1-mac-arm64.dmg) | [Intel `.dmg`](https://github.com/Tw6249/phynoma-releases/releases/download/v0.7.1/Phynoma-0.7.1-mac-x64.dmg) · [arm64 `.zip`](https://github.com/Tw6249/phynoma-releases/releases/download/v0.7.1/Phynoma-0.7.1-mac-arm64.zip) · [x64 `.zip`](https://github.com/Tw6249/phynoma-releases/releases/download/v0.7.1/Phynoma-0.7.1-mac-x64.zip) |
-| **Linux** | [x86_64 `.AppImage`](https://github.com/Tw6249/phynoma-releases/releases/download/v0.7.1/Phynoma-0.7.1-linux-x86_64.AppImage) · [amd64 `.deb`](https://github.com/Tw6249/phynoma-releases/releases/download/v0.7.1/Phynoma-0.7.1-linux-amd64.deb) | [arm64 `.AppImage`](https://github.com/Tw6249/phynoma-releases/releases/download/v0.7.1/Phynoma-0.7.1-linux-arm64.AppImage) · [arm64 `.deb`](https://github.com/Tw6249/phynoma-releases/releases/download/v0.7.1/Phynoma-0.7.1-linux-arm64.deb) · [x64 `.tar.gz`](https://github.com/Tw6249/phynoma-releases/releases/download/v0.7.1/Phynoma-0.7.1-linux-x64.tar.gz) · [arm64 `.tar.gz`](https://github.com/Tw6249/phynoma-releases/releases/download/v0.7.1/Phynoma-0.7.1-linux-arm64.tar.gz) |
-| **Android / iOS** | [`Phynoma-android.apk`](https://github.com/Tw6249/phynoma-releases/releases/download/v0.7.1/Phynoma-android.apk) | 局域网 / 内置免 VPN Tailscale（`tsnet`）扫码即连，支持 OTA 热更新；iOS 支持 Safari PWA 与 Xcode 构建 |
-| **VS Code** | [`phynoma-0.7.1.vsix`](https://github.com/Tw6249/phynoma-releases/releases/download/v0.7.1/phynoma-0.7.1.vsix) | 完整校验和：[`SHA256SUMS.txt`](https://github.com/Tw6249/phynoma-releases/releases/download/v0.7.1/SHA256SUMS.txt) |
+| **Windows** | [x64 安装版 `.exe`](https://github.com/Tw6249/phynoma-releases/releases/download/v0.7.2/Phynoma-0.7.2-win-x64-setup.exe) | [ARM64 安装版](https://github.com/Tw6249/phynoma-releases/releases/download/v0.7.2/Phynoma-0.7.2-win-arm64-setup.exe) · [x64 便携版](https://github.com/Tw6249/phynoma-releases/releases/download/v0.7.2/Phynoma-0.7.2-win-x64-portable.exe) |
+| **Android** | [`Phynoma-android.apk`](https://github.com/Tw6249/phynoma-releases/releases/download/v0.7.2/Phynoma-android.apk) | 局域网 / 内置免 VPN Tailscale（`tsnet`）扫码即连，支持原地覆盖升级与 OTA 热更新；校验和：[`SHA256SUMS.txt`](https://github.com/Tw6249/phynoma-releases/releases/download/v0.7.2/SHA256SUMS.txt) |
+| **ScholarDeck 独立包** | [`scholar_deck-0.2.0-py3-none-any.whl`](https://github.com/Tw6249/phynoma-releases/releases/download/v0.7.2/scholar_deck-0.2.0-py3-none-any.whl) | 无需 Phynoma，直接 `pip install` 并一键装进 Claude Code / Codex / Antigravity / Cursor 等 10 个 Agent |
 
 <details>
-<summary><strong>各平台安装与首次启动说明</strong></summary>
+<summary><strong>安装与首次启动说明</strong></summary>
 
 - **Windows**：安装版支持在应用内「设置 → 外观与通用 → 检查更新」一键下载、校验 SHA-256 并重启升级。
-- **macOS**：拖入 `Applications` 后首次打开若提示未公证，执行一次 `xattr -cr /Applications/Phynoma.app`。
-- **Linux**：AppImage 执行 `chmod +x Phynoma-0.7.1-linux-*.AppImage && ./Phynoma-0.7.1-linux-*.AppImage`；Debian/Ubuntu 执行 `sudo apt install ./Phynoma-0.7.1-linux-*.deb`；Hyprland / i3 / Sway 等平铺窗口管理器可加 `--native-frame`。
-- **VS Code**：运行 `code --install-extension phynoma-0.7.1.vsix --force`（需本机 Python 3.10+）。
+- **Android**：下载 `Phynoma-android.apk` 直接安装（`v0.7.1+` 可原地覆盖升级），在桌面端「设置 → 远程访问」扫码即连。
+- **ScholarDeck 独立插件（任意 Agent 通用）**：Windows 桌面端已内置全部 ScholarDeck 依赖并在「学术汇报」面板支持一键同步安装到本机 Claude Code / Codex / Antigravity / Cursor / Gemini CLI / OpenCode 等 Agent（支持 `MCP + CLI` 与免重启的 `仅 Skill + CLI` 双模式）；如需脱离 Phynoma 单独安装，下载 `scholar_deck-0.2.0-py3-none-any.whl` 后执行 `pip install scholar_deck-0.2.0-py3-none-any.whl && scholar-deck install --target auto`（详见 [`plugins/scholar-deck/README.md`](./plugins/scholar-deck/README.md)）。
+- **其他平台（macOS / Linux / iOS / VS Code）**：源码依然完整支持，请参考 [`docs/development.md`](./docs/development.md) 本地构建，或在 [Releases](https://github.com/Tw6249/phynoma-releases/releases) 获取历史归档包。
 - **无头远程服务器**：支持 `phynoma-server` / `python -m studio.daemon` 常驻运行，并通过桌面端「SSH 远程环境」或手机端直连控制。
 
 </details>
